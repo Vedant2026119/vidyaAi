@@ -1,4 +1,4 @@
-cat << 'EOF' > README.md
+
 # 🎓 University Wallah (VidyaAI) — RGPV PYQ Revision Planner
 
 An interactive, single-page academic companion built for **RGPV B.Tech students** to streamline semester exam preparation through unit-wise PYQ weightage analytics, step-by-step derivations, and AI-powered mock tests.
