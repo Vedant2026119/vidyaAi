@@ -3,7 +3,8 @@ cat << 'EOF' > README.md
 
 An interactive, single-page academic companion built for **RGPV B.Tech students** to streamline semester exam preparation through unit-wise PYQ weightage analytics, step-by-step derivations, and AI-powered mock tests.
 
-🔗 **Live Demo:** [https://vedant2026119.github.io/vidyaAi/](https://vedant2026119.github.io/vidyaAi/)
+🔗 **Live Demo:** https://vidyairgpv.vercel.app/
+
 
 ---
 
@@ -30,6 +31,6 @@ An interactive, single-page academic companion built for **RGPV B.Tech students*
 No build step or Node.js installation required:
 
 ```bash
-git clone [https://github.com/Vedant2026119/vidyaAi.git](https://github.com/Vedant2026119/vidyaAi.git)
+git clone https://vidyairgpv.vercel.app/
 cd vidyaAi
 # Open index.html directly in any modern browser
